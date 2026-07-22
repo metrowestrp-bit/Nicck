@@ -42,6 +42,28 @@ Esse é o "painel admin" grande — cobre bastante coisa que também existe como
 |---|---|---|
 | `F11` | Mostra a carteira de identidade do próprio personagem: nome, passaporte, telefone, avatar, saldo do banco, idade | Público |
 
+## Editor de veículo (`handlingzap`)
+
+| Comando | O que faz | Permissão |
+|---|---|---|
+| `/configveiculo` | Abre o painel de edição de handling do veículo em que o jogador está (motor, freio, aceleração, etc.) — inclui aba **nova** pra adicionar o veículo atual direto na concessionária (`wnConcev2`), escolhendo categoria e se é vendido por dinheiro ou gema | Dono do servidor ou quem recebeu acesso via `/adminhandling` |
+| `/adminhandling [id do jogador online]` | Concede acesso ao `/configveiculo` pra outro jogador | Só o dono do servidor |
+| `/removeradminhandling [id do jogador online]` | Remove o acesso ao `/configveiculo` de um jogador | Só o dono do servidor |
+
+## Recompensas / Battlepass (`wnEsc`)
+
+Menu próprio do vendedor (tecla/interação do recurso). O menu em si abre pra qualquer jogador — o que trava por tier é cada **sistema individual** dentro dele:
+
+| Sistema | Libera pra quem |
+|---|---|
+| Clima (mudar o clima da cidade) | `VipPrata` ou acima |
+| Rastros (efeito de rastro de arma/mãos/pés) | `VipPrata`, `VipOuro` ou `VipDiamante` |
+| Kill Effects (efeito visual/vídeo ao matar alguém) | `VipPrata`, `VipOuro` ou `VipDiamante` |
+| Luzes decorativas (postes de luz equipáveis) | Cargo `Influencer` ou `VipPrata` |
+| Pelúcias/mimos equipáveis (dragões, pixies, labubu, pokémon etc.) | Público — não tem trava de tier no config |
+
+**Admin libera os 4 sistemas travados automaticamente, sem precisar de nenhum VIP** (novo). Compra por gema de skin de arma e de pelúcia estão desativadas no config atual (`Config.SistemaGemas`).
+
 ## Outros painéis já cobertos em outros capítulos
 
 - **MDT da Polícia** (`/Police`) — ver [Polícia/DAC](02-policia-dac.md)

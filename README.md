@@ -4,7 +4,7 @@ Documento de referência com **todos os comandos** da cidade — administração
 
 Cada comando vem com: **nome**, **o que faz** e **quem pode usar** (permissão exigida).
 
-> Levantado direto do código-fonte da base (`RegisterCommand` e configs de permissão), em 2026-07-10. Comandos puramente por proximidade/tecla ou só dentro de menu NUI (sem `/comando` de chat) estão marcados como tal.
+> Levantado direto do código-fonte da base (`RegisterCommand` e configs de permissão), em 2026-07-10, atualizado em 2026-07-22. Comandos puramente por proximidade/tecla ou só dentro de menu NUI (sem `/comando` de chat) estão marcados como tal.
 
 ## Índice
 

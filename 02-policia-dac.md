@@ -43,6 +43,8 @@ Mesma estrutura de 14 patentes (Coronel → Recruta), só que sob o cargo `DAC` 
 | ATM / Registradora | Uso normal de caixa eletrônico dentro da delegacia | `Policia-14` ou `DAC-14` |
 | Garagem da Polícia (3 unidades) | Retirar/guardar viaturas | `Policia-14` |
 | Arsenal / Farmácia da Polícia | Pegar equipamento/munição/remédio de cargo | `Policia-14` (níveis específicos por armário) |
+| Arsenal — M4 (novo) | Fuzil M4 (`WEAPON_CARBINERIFLE`) adicionado ao arsenal | `Policia-14` |
+| Arsenal — PARAFAL (novo) | Fuzil PARAFAL adicionado ao arsenal, **restrito** — só quem já tem a patente permite a compra | Só **Coronel** (`Policia-1`) |
 | Baú da Polícia (Baú comum + Baú "AP") | Guardar itens do cargo | `Policia-14` (comum) / patentes mais altas pro Baú AP |
 
 ## Comandos genéricos que também se aplicam à Polícia (ver capítulo Admin)

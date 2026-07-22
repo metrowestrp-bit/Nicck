@@ -58,3 +58,23 @@ As 3 lojas já tinham sido pintadas de roxo (cor da cidade) numa atualização a
 ## 6. Pack de roupas "BabyMods Clothing Pack V3"
 
 Instalado (13 resources de roupa add-on, masculino e feminino) na loja de roupa da cidade (`nation_skinshop`) — aparece automaticamente pros jogadores comprarem, sem precisar de comando extra.
+
+## 7. Mercado Ilegal — local rotativo
+
+O ponto de venda não é mais fixo. A cada 3 horas o sistema sorteia um novo local entre 5 pontos cadastrados (fora de ordem) — só um fica ativo por vez. Ver [Mercado Ilegal](04-mercado-ilegal.md).
+
+## 8. Lavagem de Dinheiro Ilegal (novo sistema)
+
+Ponto público novo de lavagem de dinheiro (proximidade, sem comando). Até $500.000 por transação, espera de até ~4 minutos dependendo do valor, devolve 50% pro banco ao final. Ver [Mercado Ilegal](04-mercado-ilegal.md).
+
+## 9. Arsenal da Polícia — M4 e PARAFAL
+
+Dois fuzis novos no arsenal policial: **M4** (liberado pra qualquer patente) e **PARAFAL** (restrito — só quem é **Coronel**). Ver [Polícia/DAC](02-policia-dac.md).
+
+## 10. wnEsc (recompensas/battlepass) — acesso livre pra Admin
+
+Sistemas antes travados por VIP (clima, rastros, kill effects, luzes) agora liberam automaticamente pra qualquer jogador do grupo **Admin**, sem precisar ter VIP. Ver [Painéis e Menus](09-paineis-e-menus.md).
+
+## 11. handlingzap — adicionar veículo à concessionária
+
+Quem tem acesso ao `/configveiculo` agora consegue, direto pela mesma tela, adicionar o veículo atual na concessionária (`wnConcev2`) — escolhendo categoria e se é vendido por dinheiro ou gema. Ver [Painéis e Menus](09-paineis-e-menus.md).
